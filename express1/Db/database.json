@@ -1,0 +1,183 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "fullname": "Kenneth Karani",
+      "email": "admin@example.com",
+      "role": "admin",
+      "is_active": true
+    },
+    {
+      "id": 2,
+      "fullname": "John Kamau",
+      "email": "john@example.com",
+      "role": "seller",
+      "is_active": true
+    },
+    {
+      "id": 3,
+      "fullname": "Mary Wanjiku",
+      "email": "mary@example.com",
+      "role": "seller",
+      "is_active": true
+    },
+    {
+      "id": 4,
+      "fullname": "Peter Mwangi",
+      "email": "peter@example.com",
+      "role": "customer",
+      "is_active": true
+    },
+    {
+      "id": 5,
+      "fullname": "Jane Njeri",
+      "email": "jane@example.com",
+      "role": "customer",
+      "is_active": true
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "category_name": "electronics"
+    },
+    {
+      "id": 2,
+      "category_name": "fashion"
+    },
+    {
+      "id": 3,
+      "category_name": "home"
+    },
+    {
+      "id": 4,
+      "category_name": "food"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "product_name": "Samsung Galaxy A15",
+      "description": "128GB smartphone",
+      "price": 25000,
+      "category": "electronics",
+      "seller_id": 2,
+      "stock": 15
+    },
+    {
+      "id": 2,
+      "product_name": "Nike Air Max",
+      "description": "Original running shoes",
+      "price": 8500,
+      "category": "fashion",
+      "seller_id": 2,
+      "stock": 20
+    },
+    {
+      "id": 3,
+      "product_name": "Office Chair",
+      "description": "Comfortable adjustable office chair",
+      "price": 12000,
+      "category": "home",
+      "seller_id": 3,
+      "stock": 8
+    },
+    {
+      "id": 4,
+      "product_name": "HP Laptop",
+      "description": "Core i5, 8GB RAM, 512GB SSD",
+      "price": 65000,
+      "category": "electronics",
+      "seller_id": 3,
+      "stock": 5
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "user_id": 4,
+      "total_amount": 33500,
+      "status": "pending",
+      "created_at": "2026-11-28T10:30:00Z"
+    },
+    {
+      "id": 2,
+      "user_id": 5,
+      "total_amount": 65000,
+      "status": "processing",
+      "created_at": "2026-11-29T08:15:00Z"
+    }
+  ],
+  "order_items": [
+    {
+      "id": 1,
+      "order_id": 1,
+      "product_id": 1,
+      "quantity": 1,
+      "unit_price": 25000
+    },
+    {
+      "id": 2,
+      "order_id": 1,
+      "product_id": 2,
+      "quantity": 1,
+      "unit_price": 8500
+    },
+    {
+      "id": 3,
+      "order_id": 2,
+      "product_id": 4,
+      "quantity": 1,
+      "unit_price": 65000
+    }
+  ],
+  "payments": [
+    {
+      "id": 1,
+      "order_id": 1,
+      "amount": 33500,
+      "payment_method": "mpesa",
+      "transaction_reference": "QWE123456",
+      "status": "completed",
+      "paid_at": "2026-11-28T10:45:00Z"
+    },
+    {
+      "id": 2,
+      "order_id": 2,
+      "amount": 65000,
+      "payment_method": "card",
+      "transaction_reference": null,
+      "status": "pending",
+      "paid_at": null
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "product_id": 1,
+      "user_id": 4,
+      "order_id": 1,
+      "rating": 5,
+      "comment": "Great battery life and smooth performance for everyday tasks.",
+      "created_at": "2026-11-29T12:00:00Z"
+    },
+    {
+      "id": 2,
+      "product_id": 2,
+      "user_id": 4,
+      "order_id": 1,
+      "rating": 4,
+      "comment": "Very comfortable for running, true to size.",
+      "created_at": "2026-11-29T12:05:00Z"
+    },
+    {
+      "id": 3,
+      "product_id": 4,
+      "user_id": 5,
+      "order_id": 2,
+      "rating": 5,
+      "comment": "Fast SSD boot times and handles multitasking easily.",
+      "created_at": "2026-11-30T09:20:00Z"
+    }
+  ]
+}
